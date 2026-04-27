@@ -4,7 +4,7 @@ import SectionHeader from "@/components/SectionHeader";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Pricing – DataLens Analytics",
+  title: "Pricing – Predictify Analytics",
   description:
     "Transparent, fixed pricing for Python, SQL, Power BI and End-to-End data analysis services. No hidden costs.",
 };

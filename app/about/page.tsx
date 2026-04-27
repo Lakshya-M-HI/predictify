@@ -4,9 +4,9 @@ import SectionHeader from "@/components/SectionHeader";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "About Us – DataLens Analytics",
+  title: "About Us – Predictify Analytics",
   description:
-    "Learn about DataLens — our story, mission, experience, and the industries we serve.",
+    "Learn about Predictify — our story, mission, experience, and the industries we serve.",
 };
 
 export default function AboutPage() {
@@ -61,7 +61,7 @@ export default function AboutPage() {
               />
               <div className="flex flex-col gap-5 text-gray-400 text-sm leading-[1.9]">
                 <p>
-                  DataLens was founded in 2021 after watching too many businesses make critical
+                  Predictify was founded in 2021 after watching too many businesses make critical
                   decisions based on gut feeling — not because they lacked data, but because no one
                   had helped them understand it.
                 </p>

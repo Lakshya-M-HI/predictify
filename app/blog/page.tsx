@@ -4,7 +4,7 @@ import type { Metadata } from "next";
 import type { BlogPost } from "@/types";
 
 export const metadata: Metadata = {
-  title: "Blog & Insights – DataLens Analytics",
+  title: "Blog & Insights – Predictify Analytics",
   description:
     "Data analysis tips, SQL optimization, Power BI design guides, and business analytics use cases.",
 };

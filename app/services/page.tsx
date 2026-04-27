@@ -4,7 +4,7 @@ import SectionHeader from "@/components/SectionHeader";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Services – DataLens Analytics",
+  title: "Services – Predictify Analytics",
   description:
     "Detailed overview of our Python Data Analysis, SQL Analysis, Power BI Dashboard and End-to-End project services.",
 };

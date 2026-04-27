@@ -5,7 +5,7 @@ import type { Metadata } from "next";
 import type { CaseStudy } from "@/types";
 
 export const metadata: Metadata = {
-  title: "Projects & Case Studies – DataLens Analytics",
+  title: "Projects & Case Studies – Predictify Analytics",
   description:
     "Real-world data analysis case studies: Python, SQL, and Power BI projects with measurable outcomes.",
 };

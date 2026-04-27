@@ -208,7 +208,7 @@ export default function HomePage() {
       <section className="py-24 px-6 bg-white/[0.01]">
         <div className="max-w-7xl mx-auto">
           <SectionHeader
-            tag="Why DataLens"
+            tag="Why Predictify"
             title="We Speak Business,<br/>Not Just Code"
             subtitle="We ensure you know exactly what it means and what to do next."
           />

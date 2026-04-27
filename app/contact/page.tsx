@@ -254,7 +254,7 @@ export default function ContactPage() {
                 </h3>
                 <div className="flex flex-col gap-5">
                   {[
-                    { icon: "✉️", label: "Email", value: "hello@datalens.in", link: "mailto:hello@datalens.in" },
+                    { icon: "✉️", label: "Email", value: "hello@Predictify.in", link: "mailto:hello@Predictify.in" },
                     { icon: "📞", label: "Phone", value: "+91 98765 43210", link: "tel:+919876543210" },
                     { icon: "📍", label: "Location", value: "India (Remote-first)" },
                     { icon: "⏱️", label: "Response Time", value: "Within 24 business hours" },
@@ -293,7 +293,7 @@ export default function ContactPage() {
                   we'll tell you exactly what we'd do and what it would cost. Zero obligation.
                 </p>
                 <a
-                  href="mailto:hello@datalens.in?subject=Free Consultation Request"
+                  href="mailto:hello@Predictify.in?subject=Free Consultation Request"
                   className="inline-flex items-center gap-2 text-sm font-bold text-[#00E5FF] hover:gap-3 transition-all"
                 >
                   Book Free Call →
